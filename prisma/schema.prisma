@@ -1,0 +1,41 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model User {
+  id           String              @id @default(cuid())
+  displayName  String?
+  createdAt    DateTime            @default(now())
+  sessions     MeditationSession[]
+}
+
+model MeditationSession {
+  id                   String    @id @default(cuid())
+  userId               String
+  user                 User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  plannedMinutes       Int?
+  actualSeconds        Int       @default(0)
+  depthPercent         Int?
+  relaxationLevel      Int?
+  stressReduction      Int?
+  overallPercent       Int?
+  /// 指カメラ推定（瞑想前）
+  baselineBpm        Int?
+  baselineSkipped      Boolean   @default(false)
+  baselineMeasuredAt   DateTime?
+  /// 指カメラ推定（瞑想直後）
+  afterBpm             Int?
+  afterSkipped         Boolean   @default(false)
+  afterMeasuredAt      DateTime?
+  startedAt            DateTime  @default(now())
+  completedAt          DateTime?
+  createdAt            DateTime  @default(now())
+
+  @@index([userId, completedAt])
+}

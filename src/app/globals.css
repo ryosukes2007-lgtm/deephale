@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #1a3340;
+  --cyan: #6eb8c4;
+  --coral: #e07a5c;
+  --muted: #8fb1be;
+  --navy-light: #243f4d;
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-cyan: var(--cyan);
+  --color-coral: var(--coral);
+  --color-muted: var(--muted);
+  --color-navy-light: var(--navy-light);
+  --font-sans: var(--font-geist-sans);
+}
+
+body {
+  background: var(--navy);
+  color: var(--cyan);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  min-height: 100dvh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+input[type="range"] {
+  accent-color: var(--cyan);
+}
+
+@keyframes depth-ring-pulse {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 2px rgba(110, 184, 196, 0.2));
+  }
+  50% {
+    filter: drop-shadow(0 0 6px rgba(110, 184, 196, 0.45));
+  }
+}
+
+.depth-ring-fill {
+  transition: stroke-dashoffset 0.08s linear;
+  animation: depth-ring-pulse 2.8s ease-in-out infinite;
+}
+
+.depth-ring-glow {
+  transition: stroke-dashoffset 0.08s linear, opacity 0.3s ease;
+}
