@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Torepia logo — Rudy layout + maneki silhouette</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #fafafa; color: #111; }
+    h1 { font-size: 1.1rem; padding: 1rem 1.5rem 0; }
+    p { padding: 0 1rem 1rem 1.5rem; color: #555; font-size: 0.9rem; max-width: 36rem; line-height: 1.5; }
+    .row { padding: 1rem 1.5rem 2rem; display: flex; flex-direction: column; gap: 2rem; }
+    figure { margin: 0; background: #fff; padding: 2rem; border-radius: 12px; box-shadow: 0 1px 8px rgba(0,0,0,.06); }
+    figcaption { margin-top: 1rem; font-size: 0.85rem; color: #666; }
+    img { max-width: 100%; height: auto; display: block; }
+    .refs { display: flex; gap: 1rem; flex-wrap: wrap; padding: 0 1.5rem; }
+    .refs img { width: 180px; border-radius: 8px; border: 1px solid #ddd; }
+  </style>
+</head>
+<body>
+  <h1>ロゴ案 — 2枚目の型 × 1枚目の招き猫</h1>
+  <p>Rudy のように「黒シルエット + 丸文字」。中身は街写真の招き猫ポーズをミニマル化。</p>
+  <div class="refs">
+    <figure style="background:transparent;box-shadow:none;padding:0"><img src="refs/ref-maneki-street.png" alt="ref1"/><figcaption>参照1 デザインの雰囲気</figcaption></figure>
+    <figure style="background:transparent;box-shadow:none;padding:0"><img src="refs/ref-rudy-logo.png" alt="ref2"/><figcaption>参照2 ロゴの型</figcaption></figure>
+  </div>
+  <div class="row">
+    <figure>
+      <img src="logo-torepia.svg" alt="full logo"/>
+      <figcaption>フルロゴ（アイコン + Torepia）</figcaption>
+    </figure>
+    <figure>
+      <img src="logo-torepia-mark.svg" alt="mark only" width="200"/>
+      <figcaption>マークのみ（アプリアイコン用）</figcaption>
+    </figure>
+    <figure>
+      <img src="logo-torepia-mark.svg" alt="48px" width="48"/>
+      <figcaption>48px での見え方</figcaption>
+    </figure>
+  </div>
+</body>
+</html>

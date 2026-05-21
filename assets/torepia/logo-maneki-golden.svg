@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="Maneki-neko logo golden ratio">
+  <defs>
+    <style>
+      .ink { fill: none; stroke: #1a1a1a; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect width="500" height="500" fill="#ffffff"/>
+
+  <!-- phi = 1.6180339887; unit from height 500/phi^2 ~= 191 -->
+  <!-- r_body=89, r_head=r_body/phi=55, sw=r_head/phi=34, gap=r_head/phi^2=21 -->
+  <!-- body cy=302, head cy=302-89-21-55=137 -->
+
+  <g class="ink" stroke-width="34">
+    <circle cx="250" cy="302" r="89"/>
+    <circle cx="250" cy="137" r="55"/>
+    <path d="M206 98 L192 48 L228 82"/>
+    <path d="M294 98 L308 48 L272 82"/>
+    <path d="M318 168 L318 78"/>
+    <path d="M322 78 L358 78"/>
+    <path d="M168 278 L132 278"/>
+  </g>
+
+  <rect x="108" y="232" width="34" height="89" rx="17" fill="#1a1a1a"/>
+  <circle cx="250" cy="218" r="11" fill="#1a1a1a"/>
+  <path d="M222 128 Q236 142 250 128" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <path d="M250 128 Q264 142 278 128" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="298" cy="268" r="14" fill="#ffffff"/>
+</svg>

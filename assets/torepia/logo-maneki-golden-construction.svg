@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="Maneki logo construction">
+  <rect width="500" height="500" fill="#ffffff"/>
+
+  <g fill="none" stroke="#e8c840" stroke-width="1" opacity="0.5">
+    <rect x="0" y="0" width="500" height="309.02"/>
+    <rect x="0" y="190.98" width="500" height="309.02"/>
+    <line x1="309.02" y1="0" x2="309.02" y2="500"/>
+    <line x1="190.98" y1="0" x2="190.98" y2="500"/>
+  </g>
+
+  <g fill="none" stroke="#d0d0d0" stroke-width="1">
+    <circle cx="250" cy="302" r="89"/>
+    <circle cx="250" cy="137" r="55"/>
+    <line x1="250" y1="192" x2="250" y2="213"/>
+    <line x1="318" y1="78" x2="318" y2="168"/>
+    <rect x="108" y="232" width="34" height="89"/>
+  </g>
+
+  <g fill="none" stroke="#1a1a1a" stroke-width="34" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="250" cy="302" r="89"/>
+    <circle cx="250" cy="137" r="55"/>
+    <path d="M206 98 L192 48 L228 82"/>
+    <path d="M294 98 L308 48 L272 82"/>
+    <path d="M318 168 L318 78"/>
+    <path d="M322 78 L358 78"/>
+    <path d="M168 278 L132 278"/>
+  </g>
+  <rect x="108" y="232" width="34" height="89" rx="17" fill="#1a1a1a"/>
+  <circle cx="250" cy="218" r="11" fill="#1a1a1a"/>
+  <path d="M222 128 Q236 142 250 128" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <path d="M250 128 Q264 142 278 128" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="298" cy="268" r="14" fill="#ffffff"/>
+</svg>

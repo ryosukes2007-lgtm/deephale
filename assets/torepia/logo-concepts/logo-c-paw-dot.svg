@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Logo C: three beckon arcs and coin">
+  <rect width="512" height="512" fill="#ffffff"/>
+  <g transform="translate(256 240)">
+    <!-- Three beckoning arcs (classic maneki gesture abstracted) -->
+    <path d="M-20 -80 C40 -130 100 -130 130 -70" fill="none" stroke="#2e2a40" stroke-width="16" stroke-linecap="round"/>
+    <path d="M-10 -40 C50 -85 105 -85 135 -30" fill="none" stroke="#2e2a40" stroke-width="16" stroke-linecap="round"/>
+    <path d="M0 0 C55 -40 108 -40 138 15" fill="none" stroke="#2e2a40" stroke-width="16" stroke-linecap="round"/>
+    <!-- Minimal cat head peek (ear only) -->
+    <path d="M-90 -50 L-70 -95 L-50 -55 Z" fill="#2e2a40"/>
+    <circle cx="-55" cy="-35" r="35" fill="#2e2a40"/>
+    <path d="M-70 -30 Q-55 -18 -40 -30" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <!-- Coin below -->
+    <circle cx="20" cy="95" r="70" fill="#ffffff" stroke="#2e2a40" stroke-width="10"/>
+    <circle cx="20" cy="95" r="48" fill="none" stroke="#2e2a40" stroke-width="4" opacity="0.25"/>
+  </g>
+  <text x="256" y="480" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#999">C: beckon arcs + coin (minimal cat)</text>
+</svg>

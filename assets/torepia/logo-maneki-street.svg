@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="Maneki-neko street style logo">
+  <rect width="500" height="500" fill="#ffffff"/>
+
+  <!-- One black silhouette (head+body connected) -->
+  <path
+    fill="#1a1a1a"
+    d="
+      M 252 408
+      C 188 408 132 368 128 308
+      C 124 258 148 232 172 242
+      C 152 272 138 308 158 336
+      C 182 372 222 392 258 394
+      C 318 396 372 352 378 288
+      C 384 224 352 182 298 168
+      C 318 128 342 82 322 66
+      C 296 50 272 72 264 108
+      C 252 142 224 158 194 150
+      C 168 142 150 118 152 90
+      C 154 64 178 50 206 58
+      C 230 66 250 58 270 52
+      C 296 52 310 70 306 98
+      C 300 126 276 146 248 152
+      C 278 172 308 208 310 252
+      C 312 296 284 334 242 346
+      C 258 372 256 396 252 408
+      Z
+    "
+  />
+
+  <!-- White details (street sticker style, simplified) -->
+  <path d="M208 138 L218 108 L238 128 Z" fill="#ffffff"/>
+  <path d="M262 128 L272 108 L292 138 Z" fill="#ffffff"/>
+  <circle cx="188" cy="268" r="22" fill="#ffffff"/>
+  <circle cx="308" cy="248" r="18" fill="#ffffff"/>
+  <ellipse cx="138" cy="278" rx="28" ry="44" fill="#ffffff"/>
+  <rect x="248" y="188" width="44" height="8" rx="4" fill="#ffffff"/>
+  <circle cx="270" cy="202" r="10" fill="#ffffff"/>
+  <path d="M218 152 Q232 166 246 152" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M254 152 Q268 166 282 152" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M248 168 L252 176 L256 168 Z" fill="#1a1a1a"/>
+  <path d="M246 178 Q250 184 254 178" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-linecap="round"/>
+  <line x1="188" y1="158" x2="168" y2="156" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="188" y1="168" x2="168" y2="170" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="188" y1="178" x2="168" y2="182" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="312" y1="158" x2="332" y2="156" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="312" y1="168" x2="332" y2="170" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="312" y1="178" x2="332" y2="182" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M328 118 L332 108 L336 118" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M334 108 L338 98 L342 108" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M340 98 L344 88 L348 98" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+</svg>

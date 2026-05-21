@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="Maneki-neko minimal logo">
+  <rect width="500" height="500" fill="#ffffff"/>
+  <path
+    fill="#1a1a1a"
+    d="
+      M 118 368
+      C 82 365 58 328 62 278
+      C 66 228 98 192 148 182
+      C 128 228 118 288 142 328
+      C 168 362 208 382 252 384
+      C 318 386 372 342 382 278
+      C 392 214 362 168 308 152
+      C 332 108 362 62 338 48
+      C 308 34 278 58 268 98
+      C 254 132 224 152 192 144
+      C 164 136 148 108 152 78
+      C 156 52 182 42 212 52
+      C 236 60 258 52 280 48
+      C 304 48 318 66 314 94
+      C 308 120 284 140 256 146
+      C 286 168 318 204 320 248
+      C 322 292 294 332 252 344
+      C 238 362 198 378 152 372
+      C 132 370 122 370 118 368
+      Z
+    "
+  />
+  <path d="M218 132 Q234 146 250 132" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M250 132 Q266 146 282 132" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+</svg>

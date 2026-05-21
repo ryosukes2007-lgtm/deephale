@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Logo A: cat tail bowl with coin">
+  <!-- Ref: cat + fish in tail circle. Torepia: cat + coin in tail circle -->
+  <rect width="512" height="512" fill="#ffffff"/>
+  <g transform="translate(256 280)">
+    <!-- Construction guides (subtle) -->
+    <circle cx="40" cy="20" r="88" fill="none" stroke="#e0e0e0" stroke-width="1"/>
+    <!-- Cat silhouette (sitting, profile, looking at coin) -->
+    <path
+      d="M-120 -20
+         C-130 -80 -90 -130 -40 -135
+         C10 -138 45 -110 50 -70
+         C52 -55 40 -45 25 -48
+         L15 -55
+         C5 -75 20 -95 45 -88
+         C75 -78 95 -40 90 0
+         C88 25 70 45 45 50
+         L30 48
+         C10 42 -5 55 -8 75
+         C-12 110 -50 130 -95 120
+         C-130 112 -145 80 -140 45
+         C-138 15 -125 -5 -120 -20 Z"
+      fill="#2e2a40"
+    />
+    <!-- Ear -->
+    <path d="M35 -125 L55 -175 L75 -130 Z" fill="#2e2a40"/>
+    <!-- Eye (looking down at coin) -->
+    <ellipse cx="28" cy="-72" rx="10" ry="6" fill="#ffffff"/>
+    <ellipse cx="30" cy="-72" rx="5" ry="6" fill="#2e2a40"/>
+    <!-- Raised beckoning paw -->
+    <path d="M70 -55 C95 -95 115 -100 125 -75 C132 -58 120 -40 100 -38" fill="#2e2a40"/>
+    <!-- Tail arc forming bowl (negative space circle) -->
+    <path
+      d="M-95 115
+         C-60 140 20 150 75 95
+         C110 60 105 10 70 -15
+         C50 -30 25 -25 15 -5
+         C5 15 25 35 50 30
+         C85 22 100 -20 85 -55
+         C70 -85 30 -95 -5 -80"
+      fill="none"
+      stroke="#2e2a40"
+      stroke-width="28"
+      stroke-linecap="round"
+    />
+    <!-- Coin in tail circle (negative space = white) -->
+    <circle cx="42" cy="18" r="52" fill="#ffffff"/>
+    <circle cx="42" cy="18" r="52" fill="none" stroke="#2e2a40" stroke-width="6"/>
+    <rect x="32" y="8" width="20" height="20" rx="3" fill="#2e2a40" opacity="0.15"/>
+  </g>
+  <text x="256" y="480" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#999">A: cat + coin in tail circle</text>
+</svg>

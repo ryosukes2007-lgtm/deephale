@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="Maneki-neko minimal logo">
+  <rect width="500" height="500" fill="#ffffff"/>
+
+  <path
+    fill="#1a1a1a"
+    d="
+      M 128 340
+      H 360
+      C 395 300 402 220 368 188
+      C 352 168 358 218 340 268
+      H 372
+      V 300
+      C 372 210 310 148 252 148
+      C 194 148 132 210 132 300
+      V 340
+      H 128
+      Z
+    "
+  />
+
+  <!-- Ears: larger outer + inner -->
+  <path d="M158 162 L176 62 L222 132 Z" fill="#1a1a1a"/>
+  <path d="M172 128 L184 88 L208 118 Z" fill="#ffffff"/>
+  <path d="M278 132 L324 62 L342 162 Z" fill="#1a1a1a"/>
+  <path d="M292 118 L306 88 L330 128 Z" fill="#ffffff"/>
+
+  <!-- Cat eyes -->
+  <path d="M206 218 L224 232 L206 246 Z" fill="#ffffff"/>
+  <path d="M294 246 L312 232 L294 218 Z" fill="#ffffff"/>
+
+  <!-- Nose: small round -->
+  <ellipse cx="252" cy="262" rx="6" ry="5" fill="#ffffff"/>
+</svg>

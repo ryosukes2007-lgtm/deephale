@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-label="Logo B equation">
+  <rect width="720" height="520" fill="#f5f3f8"/>
+  <text x="360" y="40" text-anchor="middle" font-family="system-ui,sans-serif" font-size="20" font-weight="600" fill="#2e2a40">B = invite into this world</text>
+
+  <g transform="translate(90 100)">
+    <text x="55" y="115" text-anchor="middle" font-size="12" fill="#666">round maneki</text>
+    <text x="55" y="132" text-anchor="middle" font-size="11" fill="#999">closed eyes</text>
+    <g transform="scale(0.5)">
+      <circle cx="0" cy="-40" r="50" fill="#2e2a40"/>
+      <path d="M-40 -55 L-30 -85 L-15 -58 Z" fill="#2e2a40"/>
+      <path d="M40 -55 L30 -85 L15 -58 Z" fill="#2e2a40"/>
+      <path d="M-22 -38 Q-8 -28 6 -38" stroke="#fff" stroke-width="4" fill="none"/>
+      <path d="M6 -38 Q20 -28 34 -38" stroke="#fff" stroke-width="4" fill="none"/>
+      <ellipse cx="0" cy="30" rx="55" ry="48" fill="#2e2a40"/>
+    </g>
+  </g>
+
+  <text x="200" y="155" font-size="32" fill="#2e2a40">+</text>
+
+  <g transform="translate(250 100)">
+    <text x="70" y="115" text-anchor="middle" font-size="12" fill="#666">beckon arc</text>
+    <text x="70" y="132" text-anchor="middle" font-size="11" fill="#999">wraps coin portal</text>
+    <path d="M20 60 C60 10 130 5 150 55" fill="none" stroke="#2e2a40" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="120" cy="50" r="45" fill="none" stroke="#d4a030" stroke-width="6"/>
+  </g>
+
+  <text x="430" y="155" font-size="32" fill="#2e2a40">=</text>
+
+  <g transform="translate(470 90) scale(0.42)">
+    <use href="#mark"/>
+  </g>
+  <text x="560" y="200" text-anchor="middle" font-size="12" fill="#c9323f">into Torepia world</text>
+
+  <defs>
+    <g id="mark">
+      <circle cx="118" cy="-8" r="78" fill="#f5f3f8" stroke="#2e2a40" stroke-width="10"/>
+      <path d="M52 -95 C95 -145 175 -150 198 -85 C210 -48 188 -5 155 8" fill="none" stroke="#2e2a40" stroke-width="14" stroke-linecap="round"/>
+      <path d="M0 -118 C-72 -118 -105 -75 -98 -30 C-94 -5 -75 12 -52 8 C-95 25 -125 55 -118 95 C-112 130 -70 150 -25 145 C35 138 75 105 72 55 C70 20 45 -5 15 -8 C-5 -10 -18 -35 -12 -58 C-5 -88 25 -118 0 -118 Z" fill="#2e2a40"/>
+      <path d="M-52 -128 L-38 -172 L-18 -132 Z" fill="#2e2a40"/>
+      <path d="M52 -128 L38 -172 L18 -132 Z" fill="#2e2a40"/>
+      <path d="M-38 -52 Q-18 -38 2 -52" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-2 -52 Q18 -38 38 -52" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <text x="360" y="280" text-anchor="middle" font-size="14" fill="#555">Mascot link: plump sit / gentle closed eyes / maneki pose from maneki-hero-traditional</text>
+  <text x="360" y="305" text-anchor="middle" font-size="14" fill="#555">Meaning: cat beckons you through the coin ring into the platform world</text>
+</svg>

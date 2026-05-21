@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Maneki-neko logo">
+  <rect width="512" height="512" fill="#ffffff"/>
+  <g fill="#1a1a1a">
+    <ellipse cx="256" cy="268" rx="118" ry="108"/>
+    <circle cx="256" cy="148" r="96"/>
+    <path d="M198 128 L184 72 L228 108 Z"/>
+    <path d="M314 128 L328 72 L284 108 Z"/>
+    <path d="M318 188 L318 118 L368 118" stroke="#1a1a1a" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <circle cx="368" cy="108" r="20" fill="#1a1a1a"/>
+    <ellipse cx="168" cy="268" rx="28" ry="22"/>
+    <rect x="128" y="238" width="48" height="72" rx="24"/>
+    <circle cx="256" cy="218" r="16"/>
+  </g>
+  <path d="M220 148 Q240 164 260 148" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M252 148 Q272 164 292 148" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+</svg>
