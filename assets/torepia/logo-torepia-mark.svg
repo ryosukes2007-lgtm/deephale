@@ -1,21 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Torepia maneki mark">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 200" role="img" aria-label="Torepia maneki mark">
   <rect width="200" height="200" fill="#ffffff"/>
-  <g fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="100" cy="120" r="44" stroke-width="15"/>
-    <circle cx="100" cy="56" r="32" stroke-width="15"/>
-    <path d="M74 40 L62 12 L92 34" stroke-width="13"/>
-    <path d="M126 40 L138 12 L108 34" stroke-width="13"/>
-    <path d="M124 48 L124 14" stroke-width="13"/>
-    <path d="M128 14 L142 14" stroke-width="11"/>
-    <path d="M54 104 L38 104" stroke-width="11"/>
-    <circle cx="100" cy="88" r="4.5" stroke-width="7"/>
-    <line x1="58" y1="62" x2="42" y2="60" stroke-width="2.5"/>
-    <line x1="58" y1="72" x2="42" y2="74" stroke-width="2.5"/>
-    <line x1="142" y1="62" x2="158" y2="60" stroke-width="2.5"/>
-    <line x1="142" y1="72" x2="158" y2="74" stroke-width="2.5"/>
-  </g>
-  <rect x="22" y="84" width="20" height="46" rx="10" fill="#000000"/>
-  <path d="M80 52 Q90 62 100 52" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
-  <path d="M100 52 Q110 62 120 52" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
-  <circle cx="122" cy="106" r="9" fill="#ffffff"/>
+  <svg x="8" y="36" width="184" height="122" viewBox="80 0 864 682" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <image href="logo-maneki-base.png" width="1024" height="682"/>
+    <path
+      fill="#000000"
+      d="
+        M 248 455
+        C 204 453 168 415 164 369
+        C 160 327 188 309 216 331
+        C 234 347 240 389 250 439
+        Z
+      "
+    />
+  </svg>
 </svg>

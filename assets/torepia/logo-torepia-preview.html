@@ -3,38 +3,43 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Torepia logo — Rudy layout + maneki silhouette</title>
+  <title>Torepia — Rudy 型ロゴ</title>
   <style>
-    body { margin: 0; font-family: system-ui, sans-serif; background: #fafafa; color: #111; }
-    h1 { font-size: 1.1rem; padding: 1rem 1.5rem 0; }
-    p { padding: 0 1rem 1rem 1.5rem; color: #555; font-size: 0.9rem; max-width: 36rem; line-height: 1.5; }
-    .row { padding: 1rem 1.5rem 2rem; display: flex; flex-direction: column; gap: 2rem; }
-    figure { margin: 0; background: #fff; padding: 2rem; border-radius: 12px; box-shadow: 0 1px 8px rgba(0,0,0,.06); }
+    body { margin: 0; font-family: system-ui, sans-serif; background: #f0f0f0; color: #111; }
+    h1 { font-size: 1rem; padding: 1.25rem 1.5rem 0; font-weight: 600; }
+    p { padding: 0 1.5rem 1rem; color: #555; font-size: 0.9rem; max-width: 40rem; line-height: 1.55; }
+    .refs { display: flex; gap: 1.5rem; flex-wrap: wrap; padding: 0 1.5rem 1rem; align-items: flex-end; }
+    .refs figure { margin: 0; }
+    .refs img { height: 72px; width: auto; background: #fff; padding: 8px 12px; border-radius: 8px; border: 1px solid #ddd; }
+    .refs figcaption { font-size: 11px; color: #666; margin-top: 6px; }
+    .row { padding: 0 1.5rem 2rem; display: flex; flex-direction: column; gap: 1.5rem; }
+    figure.card { margin: 0; background: #fff; padding: 2rem; border-radius: 12px; border: 1px solid #ddd; }
+    figure.card img { max-width: 100%; height: auto; display: block; }
     figcaption { margin-top: 1rem; font-size: 0.85rem; color: #666; }
-    img { max-width: 100%; height: auto; display: block; }
-    .refs { display: flex; gap: 1rem; flex-wrap: wrap; padding: 0 1.5rem; }
-    .refs img { width: 180px; border-radius: 8px; border: 1px solid #ddd; }
+    .sizes { display: flex; gap: 2rem; align-items: flex-end; flex-wrap: wrap; }
   </style>
 </head>
 <body>
-  <h1>ロゴ案 — 2枚目の型 × 1枚目の招き猫</h1>
-  <p>Rudy のように「黒シルエット + 丸文字」。中身は街写真の招き猫ポーズをミニマル化。</p>
+  <h1>ロゴ — Rudy と同じ並び（左:招き猫 / 右:Torepia）</h1>
+  <p>猫は <code>logo-maneki-base.png</code> そのまま＋尻尾のみ。キャッチは Rudy の <code>smart robot</code> に合わせて <code>side hustle</code>（変更可）。</p>
   <div class="refs">
-    <figure style="background:transparent;box-shadow:none;padding:0"><img src="refs/ref-maneki-street.png" alt="ref1"/><figcaption>参照1 デザインの雰囲気</figcaption></figure>
-    <figure style="background:transparent;box-shadow:none;padding:0"><img src="refs/ref-rudy-logo.png" alt="ref2"/><figcaption>参照2 ロゴの型</figcaption></figure>
+    <figure><img src="refs/ref-rudy-logo.png" alt="Rudy"/><figcaption>参照 Rudy</figcaption></figure>
+    <figure><img src="logo-torepia.png" alt="Torepia"/></figure>
   </div>
   <div class="row">
-    <figure>
-      <img src="logo-torepia.svg" alt="full logo"/>
-      <figcaption>フルロゴ（アイコン + Torepia）</figcaption>
+    <figure class="card">
+      <img src="logo-torepia.svg" alt="Torepia full logo"/>
+      <figcaption>フルロゴ <code>logo-torepia.svg</code></figcaption>
     </figure>
-    <figure>
-      <img src="logo-torepia-mark.svg" alt="mark only" width="200"/>
-      <figcaption>マークのみ（アプリアイコン用）</figcaption>
-    </figure>
-    <figure>
-      <img src="logo-torepia-mark.svg" alt="48px" width="48"/>
-      <figcaption>48px での見え方</figcaption>
+    <figure class="card sizes">
+      <div>
+        <img src="logo-torepia-mark.svg" alt="mark" width="120"/>
+        <figcaption>マーク 120px</figcaption>
+      </div>
+      <div>
+        <img src="logo-torepia-mark.svg" alt="mark 48" width="48"/>
+        <figcaption>48px</figcaption>
+      </div>
     </figure>
   </div>
 </body>
