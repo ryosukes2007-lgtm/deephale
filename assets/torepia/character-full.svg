@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-label="Poko full character">
+  <rect width="640" height="640" fill="#e52828"/>
+
+  <g fill="#ffffff">
+    <path d="M268 218 L280 128 L298 205 Z"/>
+    <path d="M298 205 L320 82 L348 205 Z"/>
+    <path d="M348 205 L363 130 L378 220 Z"/>
+
+    <path
+      d="M250 230
+         C208 218 152 175 140 118
+         C132 90 148 70 178 80
+         C210 90 235 140 245 188
+         C250 212 250 230 Z"
+    />
+    <path
+      d="M390 230
+         C432 218 488 175 500 118
+         C508 90 492 70 462 80
+         C430 90 405 140 395 188
+         C390 212 390 230 Z"
+    />
+
+    <path
+      d="M155 500
+         L255 500
+         L255 470
+         Q320 440 385 470
+         L385 500
+         L485 500
+         L485 460
+         C538 440 560 378 558 322
+         C556 272 548 232 518 208
+         C498 190 458 175 420 170
+         L220 170
+         C182 175 142 190 122 208
+         C92 232 84 272 82 322
+         C80 378 102 440 155 460
+         Z"
+    />
+
+    <ellipse cx="133" cy="345" rx="28" ry="19"/>
+    <ellipse cx="507" cy="345" rx="28" ry="19"/>
+  </g>
+
+  <!-- Face (red cutouts on white) -->
+  <circle cx="262" cy="318" r="15" fill="#e52828"/>
+  <circle cx="378" cy="318" r="15" fill="#e52828"/>
+  <path
+    d="M272 368 Q300 392 338 358"
+    fill="none"
+    stroke="#e52828"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M340 358
+       Q368 350 378 372
+       Q368 392 348 385
+       Q332 378 340 358 Z"
+    fill="#ffffff"
+    stroke="#e52828"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <line x1="358" y1="366" x2="358" y2="382" stroke="#e52828" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

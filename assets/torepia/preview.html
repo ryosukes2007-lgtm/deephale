@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Silhouette only</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #111; color: #eee; padding: 2rem; }
+    h1 { font-size: 1.1rem; }
+    p { color: #888; font-size: 0.85rem; }
+    .grid { display: flex; gap: 2rem; align-items: flex-end; flex-wrap: wrap; }
+    .cell { text-align: center; }
+    .cell span { display: block; margin-top: 0.5rem; font-size: 0.7rem; color: #666; }
+    .mask { border-radius: 22%; }
+  </style>
+</head>
+<body>
+  <h1>形だけ（目・口なし）</h1>
+  <p>赤背景・白シルエット</p>
+  <div class="grid">
+    <div class="cell"><img class="mask" src="icon-1024.png" width="180" height="180" alt="" /><span>1024</span></div>
+    <div class="cell"><img class="mask" src="icon-48.png" width="48" height="48" alt="" /><span>48</span></div>
+    <img src="poko-800.png" width="200" height="200" alt="" />
+  </div>
+</body>
+</html>

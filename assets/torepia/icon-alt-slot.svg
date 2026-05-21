@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Torepia app icon variant">
+  <!-- Variant B: mascot + 3 slots (more HUD, busier) -->
+  <rect width="512" height="512" rx="112" fill="#7c6cf0"/>
+  <circle cx="256" cy="240" r="120" fill="#f0eef8"/>
+  <path
+    d="M156 228 Q256 178 356 228 Q356 268 256 278 Q156 268 156 228 Z"
+    fill="#d8d0f5"
+  />
+  <circle cx="220" cy="238" r="16" fill="#2e2a40"/>
+  <circle cx="292" cy="238" r="16" fill="#2e2a40"/>
+  <rect x="148" y="368" width="56" height="56" rx="14" fill="#f0eef8" opacity="0.95"/>
+  <rect x="228" y="368" width="56" height="56" rx="14" fill="#f0eef8"/>
+  <rect x="308" y="368" width="56" height="56" rx="14" fill="#f0eef8" opacity="0.95"/>
+  <rect x="232" y="372" width="48" height="48" rx="12" fill="#5ee4d4" opacity="0.5"/>
+  <rect x="312" y="372" width="48" height="48" rx="12" fill="#ffc857" opacity="0.45"/>
+</svg>

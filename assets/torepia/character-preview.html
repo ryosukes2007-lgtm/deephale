@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Poko — キャラ全体 → 顔でアプリ</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background: #111;
+      color: #eee;
+      padding: 2rem;
+    }
+    h1 { font-size: 1.15rem; margin: 0 0 0.5rem; }
+    p { color: #888; font-size: 0.9rem; max-width: 52rem; line-height: 1.6; }
+    .row { display: flex; gap: 2rem; flex-wrap: wrap; align-items: flex-start; margin-top: 2rem; }
+    figure { margin: 0; }
+    figcaption { font-size: 0.75rem; color: #666; margin-top: 0.5rem; }
+    .phone {
+      width: 280px;
+      border-radius: 28px;
+      overflow: hidden;
+      border: 3px solid #333;
+      background: #e52828;
+    }
+    .phone-header {
+      height: 200px;
+      background: url('character-face.png') center top / cover no-repeat;
+    }
+    .phone-body {
+      padding: 1rem;
+      background: #1a1a1a;
+      min-height: 120px;
+      font-size: 0.8rem;
+      color: #666;
+    }
+    img.full { max-width: 360px; width: 100%; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <h1>1体のキャラ → 顔だけアプリ画面</h1>
+  <p>
+    まず <strong>character-full</strong> で写真のようにキャラ全体を1枚で作る。
+    そのうえの <strong>character-face</strong> をアプリの画面上部（背景）に使う想定。
+  </p>
+
+  <div class="row">
+    <figure>
+      <img class="full" src="character-full.png" alt="Full character" />
+      <figcaption>character-full.png（全体）</figcaption>
+    </figure>
+
+    <figure>
+      <img class="full" src="character-face.png" alt="Face crop" />
+      <figcaption>character-face.png（顔ゾーン）</figcaption>
+    </figure>
+
+    <figure>
+      <div class="phone">
+        <div class="phone-header"></div>
+        <div class="phone-body">下は通常のUI（仮）</div>
+      </div>
+      <figcaption>アプリ画面イメージ（顔＝背景）</figcaption>
+    </figure>
+  </div>
+</body>
+</html>
